@@ -1,10 +1,11 @@
 # University-FAQ-Assistant
-Overview
+
+#Overview
 
 The University FAQ Assistant is an AI-powered chatbot designed to answer student queries related to course catalogs, academic regulations, and campus policies.
 It leverages Retrieval-Augmented Generation (RAG) to produce accurate, document-grounded responses, significantly reducing response time and operational costs compared to traditional helpdesks.
 
-Problem Statement
+#Problem Statement
 
 Universities handle thousands of repetitive student queries regarding:
 
@@ -20,7 +21,7 @@ Campus services and facilities
 
 Manual handling is time-consuming, expensive, and inconsistent.
 
-Solution
+#Solution
 
 This project implements a context-aware FAQ chatbot that:
 
@@ -32,7 +33,7 @@ Retrieves the most relevant sections for each query
 
 Generates answers strictly from authorized university content
 
-Key Features
+#Key Features
 
 Course catalog question answering
 
@@ -48,7 +49,8 @@ Easy document updates without model retraining
 
 Source-grounded responses
 
-System Architecture
+#System Architecture
+
 User Query
    ↓
 Query Embedding
@@ -61,7 +63,7 @@ LLM (Context-Grounded Generation)
    ↓
 Chatbot Response
 
-Technology Stack
+#Technology Stack
 Backend
 
 Python 3.10+
@@ -90,7 +92,7 @@ Docker
 
 Cloud or on-premise server
 
-Project Structure
+#Project Structure
 university-faq-assistant/
 │
 ├── data/
@@ -114,7 +116,7 @@ university-faq-assistant/
 ├── README.md
 └── evaluation.md
 
-Installation
+#Installation
 1. Clone the Repository
 git clone https://github.com/your-username/university-faq-assistant.git
 cd university-faq-assistant
@@ -218,11 +220,3 @@ Admissions and enrollment support
 
 Internal staff policy lookup
 
-License
-
-This project is licensed under the MIT License.
-
-Disclaimer
-
-This chatbot is an informational tool only.
-Official university circulars and notifications take precedence over chatbot responses.
